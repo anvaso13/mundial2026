@@ -1,4 +1,4 @@
-const CACHE = 'mundial2026-v1';
+const CACHE = 'mundial2026-v2';
 const ASSETS = ['/', '/index.html', '/manifest.json', '/icon.svg'];
 
 self.addEventListener('install', e => {
