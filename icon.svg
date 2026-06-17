@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1565C0"/>
+  <circle cx="256" cy="210" r="128" fill="white"/>
+  <!-- Soccer ball pentagons -->
+  <polygon points="256,118 298,148 282,196 230,196 214,148" fill="#1a1a2e"/>
+  <polygon points="374,184 356,140 316,144 302,192 334,222" fill="#1a1a2e"/>
+  <polygon points="138,184 156,140 196,144 210,192 178,222" fill="#1a1a2e"/>
+  <polygon points="322,278 370,256 358,210 322,206 306,252" fill="#1a1a2e"/>
+  <polygon points="190,278 142,256 154,210 190,206 206,252" fill="#1a1a2e"/>
+  <!-- 2026 label -->
+  <rect x="88" y="376" width="336" height="80" rx="16" fill="rgba(255,255,255,0.15)"/>
+  <text x="256" y="434" font-size="64" font-weight="900" text-anchor="middle"
+    fill="white" font-family="Arial Black, Arial, sans-serif" letter-spacing="-1">2026</text>
+</svg>
